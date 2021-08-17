@@ -1,14 +1,14 @@
 ## VMs NIC 설정
 
-vEthernet(In-NIC) TCP/IPv4 
+vEthernet(WSL) TCP/IPv4 
 > IP : 10.0.0.254  
 > 서브넷 마스크 : 255.255.255.0  
 
 Wi-Fi 공유 속성  
-> 홈 네트워킹 연결 : vEthernet(In-NIC) 
+> 홈 네트워킹 연결 : vEthernet(WSL) 
 
 ubuntu20.04 설정  
-> 네트워크 어댑터 가상 스위치 In-NIC 사용
+> 네트워크 어댑터 가상 스위치 WSL 사용
 
 ***
 ## ubuntu20.04 NIC 설정
