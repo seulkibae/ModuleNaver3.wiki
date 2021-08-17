@@ -12,7 +12,7 @@
 # WAS 
 
  ✔ [WAS 시스템 구성](https://github.com/seulkibae/ModuleNaver3/wiki/WAS-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%84%B1)  
- ✔ NIC  
+ ✔ [NIC](https://github.com/seulkibae/ModuleNaver3/wiki/NIC)  
     
 ### Python
  ✔ [Python3.8 설치](https://github.com/seulkibae/ModuleNaver3/wiki/Ubuntu-Python-3.8-%EC%84%A4%EC%B9%98#ubuntu%EC%97%90-python38%EC%84%A4%EC%B9%98)  
