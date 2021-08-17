@@ -1,6 +1,6 @@
 1. 아파치 이미지 다운로드
 `$ docker pull httpd:latest` 
-
+![그림1](https://user-images.githubusercontent.com/87625548/129691823-ed1f0182-b3e3-42a4-a50b-38931851205f.png)
 2. 아파치 실행
 ` $ docker run -d --name apache -p 8080:80 httpd`
 
