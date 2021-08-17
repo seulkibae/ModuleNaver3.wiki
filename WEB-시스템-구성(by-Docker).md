@@ -16,7 +16,7 @@ TCP 포트는 80번으로 호스트와 매칭, 터미널 접속(-t)해서 입출
 ![5](https://user-images.githubusercontent.com/87625593/129689717-4929dc7f-4e5a-416e-a223-b33193443730.jpg)
 Y를 눌러 나머지 설치 진행
 ![6](https://user-images.githubusercontent.com/87625593/129689990-6b88c718-2975-4e7f-8373-4441d92a66d7.jpg)
-지리코드 : 6. Asia, 나라코드 : 69. Seoul 선택
+Geographic area : 6. Asia / Time zone : 69. Seoul 선택
 
 ## 6. Apache 설치 확인
 ![7](https://user-images.githubusercontent.com/87625593/129690361-66563c01-4a44-46a6-b7a4-e1154873c654.jpg)
