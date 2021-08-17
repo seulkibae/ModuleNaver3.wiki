@@ -7,7 +7,7 @@
    
 ### 👀 [Apache vs Nginx](https://github.com/seulkibae/ModuleNaver3/wiki/Apache-vs-NginX) 
    
- ✔ Apache 설치  
+ ✔ [Apache 설치](https://github.com/seulkibae/ModuleNaver3/wiki/Apache-%EC%84%A4%EC%B9%98)    
  ✔ Apache 설정  
 
 ***
