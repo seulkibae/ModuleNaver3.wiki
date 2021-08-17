@@ -1,19 +1,21 @@
-# [Home](https://github.com/seulkibae/ModuleNaver3/wiki)
-# WEB
- ✔ WEB 시스템 구성  
+##  What is WEB & WAS?    
+👀  [What is WEB & WAS?](https://github.com/seulkibae/ModuleNaver3/wiki/Web%EC%84%9C%EB%B2%84-&-Was-%EC%84%9C%EB%B2%84)
+
+## WEB
+ ✔ [WEB 시스템 구성](https://github.com/seulkibae/ModuleNaver3/wiki/WEB-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%84%B1)  
    
 ### Apache vs NginX
- 👀 Apache와 Nginx의 차이  
+ 👀 [Apache vs Nginx](https://github.com/seulkibae/ModuleNaver3/wiki/Apache-vs-NginX)    
  ✔ Apache 선택 이유  
  ✔ Apache 설치  
  ✔ Apache 설정  
 
 ***
-# WAS 
+## WAS 
 
  ✔ [WAS 시스템 구성](https://github.com/seulkibae/ModuleNaver3/wiki/WAS-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%84%B1)  
  ✔ [NIC](https://github.com/seulkibae/ModuleNaver3/wiki/NIC)  
-    
+ ✔ [HTTP Method](https://github.com/seulkibae/ModuleNaver3/wiki/HTTP-Method)     
 ### Python
  ✔ [Python3.8 설치](https://github.com/seulkibae/ModuleNaver3/wiki/Ubuntu-Python-3.8-%EC%84%A4%EC%B9%98#ubuntu%EC%97%90-python38%EC%84%A4%EC%B9%98)  
  ✔ [Python 3.8 버전을 기본값으로 설정하기 ](https://github.com/seulkibae/ModuleNaver3/wiki/Python3.8-%EB%B2%84%EC%A0%84%EC%9D%84-%EA%B8%B0%EB%B3%B8%EA%B0%92%EC%9C%BC%EB%A1%9C-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0) 
