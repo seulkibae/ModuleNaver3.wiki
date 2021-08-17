@@ -12,7 +12,7 @@
 
 ***
 서버가 작동하는 것을 확인할 수 있다.
-![그림1](https://user-images.githubusercontent.com/87625548/129669276-1c67a68c-3fa0-4fdf-bb5b-64cdae5b97f1.jpg)
+![그림3](https://user-images.githubusercontent.com/87625548/129692544-3d52752a-5eff-408b-b759-d65e40046577.png)
 
 
 
