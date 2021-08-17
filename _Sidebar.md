@@ -14,6 +14,8 @@
 ## WAS 
 
  ✔ [WAS 시스템 구성](https://github.com/seulkibae/ModuleNaver3/wiki/WAS-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%84%B1)  
+ 🔨 [WAS 생성(by Hyper-V)](https://github.com/seulkibae/ModuleNaver3/wiki/WAS-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%83%9D%EC%84%B1-(by-Hyper-V))
+
  ✔ [NIC](https://github.com/seulkibae/ModuleNaver3/wiki/NIC)  
  ✔ [HTTP Method](https://github.com/seulkibae/ModuleNaver3/wiki/HTTP-Method)     
  ✔ Python  
