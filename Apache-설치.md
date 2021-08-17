@@ -9,5 +9,8 @@
 * -p: [호스트 포트]:[컨테이너 포트]. 포트포워딩한다. (필수, 서버니까)
 
 ***
+서버가 작동하는 것을 확인할 수 있다.
 ![그림1](https://user-images.githubusercontent.com/87625548/129669276-1c67a68c-3fa0-4fdf-bb5b-64cdae5b97f1.jpg)
+
+
 
