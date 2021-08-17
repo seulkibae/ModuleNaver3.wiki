@@ -1,18 +1,3 @@
-WEB 이름 
-> module3-WEB.docker  
- 
-VMs 위치
->  C:\APIServer\
-
-서버 엔진
-> Apache Tomcat 8.x(미정)  
-
-포트 번호 
-> 80
-
-호출 방식  
-> GET
-
 ## 1. sudo apt update
 ![sudo apt update](https://user-images.githubusercontent.com/87625593/129687449-3e27aaac-df80-413e-8bb6-d491614002b7.jpg)
 
