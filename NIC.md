@@ -1,4 +1,4 @@
-# VMs NIC 설정
+## VMs NIC 설정
 
 vEthernet(In-NIC) TCP/IPv4 
 > IP : 10.0.0.254  
@@ -11,7 +11,7 @@ ubuntu20.04 설정
 > 네트워크 어댑터 가상 스위치 In-NIC 사용
 
 ***
-# ubuntu20.04 NIC 설정
+## ubuntu20.04 NIC 설정
 
 IPv4 Method  
 > Subnet : 10.0.0.0/24  
