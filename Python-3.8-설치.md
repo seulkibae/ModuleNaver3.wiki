@@ -1,4 +1,4 @@
-## Ubuntu에 Python3.8설치
+## Python3.8 설치
 1. sudo apt update
 1. sudo apt upgrade
 1. sudo apt install software-properties-common
