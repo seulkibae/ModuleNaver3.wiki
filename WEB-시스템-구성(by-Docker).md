@@ -18,5 +18,5 @@ Y를 눌러 나머지 설치 진행
 ![6](https://user-images.githubusercontent.com/87625593/129689990-6b88c718-2975-4e7f-8373-4441d92a66d7.jpg)
 Geographic area : 6. Asia / Time zone : 69. Seoul 선택
 
-## 6. Apache 설치 확인
+## 6. Apache 설치 및 버전 확인
 ![7](https://user-images.githubusercontent.com/87625593/129690361-66563c01-4a44-46a6-b7a4-e1154873c654.jpg)
