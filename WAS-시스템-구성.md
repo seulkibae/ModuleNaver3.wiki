@@ -14,7 +14,7 @@ VMs 위치
 > 30GB
 
 가상스위치 
->  NIC-01 사용  
+>  WSL
 
 이미지 파일
 > ubuntu-20.04.2-live-server-amd64.iso  
