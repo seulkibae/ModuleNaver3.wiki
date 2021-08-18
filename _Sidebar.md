@@ -8,7 +8,8 @@
 ### 👀 [Apache vs Nginx](https://github.com/seulkibae/ModuleNaver3/wiki/Apache-vs-NginX) 
    
  ✔ [Apache 설치](https://github.com/seulkibae/ModuleNaver3/wiki/Apache-%EC%84%A4%EC%B9%98)    
- ✔ Apache 설정  
+ ✔ [WEB 생성(by docker)](https://github.com/seulkibae/ModuleNaver3/wiki/WEB-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%84%B1(by-Docker))  
+ ✔ [Apache 기본설정 변경](https://github.com/seulkibae/ModuleNaver3/wiki/Apache-%EA%B8%B0%EB%B3%B8%EC%84%A4%EC%A0%95-%EB%B3%80%EA%B2%BD)   
 
 ***
 ## WAS 
