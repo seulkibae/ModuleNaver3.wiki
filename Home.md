@@ -22,5 +22,6 @@
 *  [Python 3.8 버전을 기본값으로 설정하기 ](https://github.com/seulkibae/ModuleNaver3/wiki/Python3.8-%EB%B2%84%EC%A0%84%EC%9D%84-%EA%B8%B0%EB%B3%B8%EA%B0%92%EC%9C%BC%EB%A1%9C-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0) 
 
 ***
-## PROXY SERVER 
-👀  [What is PROXY SERVER?]
+## Proxy Server 
+👀  [What is Proxy Server?](https://github.com/seulkibae/ModuleNaver3/wiki/%ED%94%84%EB%A1%9D%EC%8B%9C-%EC%84%9C%EB%B2%84%EC%9D%98-%EC%82%AC%EC%9A%A9%EB%AA%A9%EC%A0%81)  
+
