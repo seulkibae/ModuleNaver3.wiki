@@ -1,4 +1,4 @@
-## Python3.8 설치
+## Python 3.8 설치
 ### 1. sudo apt update
 ![1](https://user-images.githubusercontent.com/87625593/129835158-60559de9-c9bf-4f8f-9bc5-0a67b75781d3.jpg)
 ### 2. sudo apt upgrade
