@@ -27,4 +27,6 @@
 ***
 ## Proxy Server 
 👀  [What is Proxy Server?](https://github.com/seulkibae/ModuleNaver3/wiki/%ED%94%84%EB%A1%9D%EC%8B%9C-%EC%84%9C%EB%B2%84%EC%9D%98-%EC%82%AC%EC%9A%A9%EB%AA%A9%EC%A0%81)  
+   ✔ [Forward Proxy vs. Reverse Proxy](https://github.com/seulkibae/ModuleNaver3/wiki/Forward-Proxy-vs.-Reverse-Proxy)  
+
 
