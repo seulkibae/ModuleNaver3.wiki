@@ -14,7 +14,8 @@
 ## WAS 
 
  ✔ [WAS 시스템 구성](https://github.com/seulkibae/ModuleNaver3/wiki/WAS-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%84%B1)  
- 🔨 [WAS 생성(by Hyper-V)](https://github.com/seulkibae/ModuleNaver3/wiki/WAS-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%83%9D%EC%84%B1-(by-Hyper-V))
+ 🔨 [WAS 생성(by Hyper-V)](https://github.com/seulkibae/ModuleNaver3/wiki/WAS-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%83%9D%EC%84%B1-(by-Hyper-V))  
+ 🔨 [생성한 가상컴퓨터에 ubuntu 설치하기](https://github.com/seulkibae/ModuleNaver3/wiki/%EA%B0%80%EC%83%81-%EC%BB%B4%ED%93%A8%ED%84%B0%EC%97%90-ubuntu-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0)  
 
  ✔ [NIC](https://github.com/seulkibae/ModuleNaver3/wiki/NIC)  
  ✔ [HTTP Method](https://github.com/seulkibae/ModuleNaver3/wiki/HTTP-Method)     
