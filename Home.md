@@ -8,7 +8,7 @@
    
  ✔ [Apache 설치](https://github.com/seulkibae/ModuleNaver3/wiki/Apache-%EC%84%A4%EC%B9%98)  
  ✔ [WEB 생성(by docker)](https://github.com/seulkibae/ModuleNaver3/wiki/WEB-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%84%B1(by-Docker))  
- ✔ Apache 설정  
+ ✔ Apache 기본설정 변경  
 
 ***
 ## WAS 
