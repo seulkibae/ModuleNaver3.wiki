@@ -20,6 +20,7 @@
  🔨 [flask 설치](https://github.com/seulkibae/ModuleNaver3/wiki/Flask-%EC%84%A4%EC%B9%98)  
 
  ✔ [NIC](https://github.com/seulkibae/ModuleNaver3/wiki/NIC)  
+✔ [WSL 2의 통신 방법](https://github.com/seulkibae/ModuleNaver3/wiki/WLS-2%EC%9D%98-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%ED%86%B5%EC%8B%A0-%EB%B0%A9%EB%B2%95)   
  ✔ [HTTP Method](https://github.com/seulkibae/ModuleNaver3/wiki/HTTP-Method)     
  ✔ Python  
 *  [Python3.8 설치](https://github.com/seulkibae/ModuleNaver3/wiki/Ubuntu-Python-3.8-%EC%84%A4%EC%B9%98#ubuntu%EC%97%90-python38%EC%84%A4%EC%B9%98)  
