@@ -1,3 +1,5 @@
+##  WSL2 인스턴스와 호스트 측의 Hyper V에 운영 중인 VM과 네트워크 연결을 하는 방법  
+
 자신의 컴퓨터에 설치된 wsl 인스턴스 상황이 아래와 같을 때  
 ` wsl -l -v`  
 ![07](https://user-images.githubusercontent.com/87625547/130029235-b5b04b27-9ee2-49da-8b67-798f657db1d2.png)  
