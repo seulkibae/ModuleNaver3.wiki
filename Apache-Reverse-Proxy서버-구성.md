@@ -1,4 +1,4 @@
-1. Dockerfile작성  
+1. Dockerfile작성 
 <img width="962" alt="그림1" src="https://user-images.githubusercontent.com/87625548/130323458-900a1126-f7a1-4f57-9f8a-2511f5be6ee2.png">
 
 ***
@@ -40,4 +40,8 @@ web`
 7. 결과 확인  
 ![그림7](https://user-images.githubusercontent.com/87625548/130324248-33b31a40-a4d4-4653-919c-e37bef883e69.png)
 http://module.com:90 으로 접속했을 때 위와 같은 결과가 나오길 기대했지만 실행된 컨테이너에 접속하면 아래와 같은 결과가 나옴. (http://module.com:90에 접속하면 해당페이지가 없다고 나옴.)
-![그림8](https://user-images.githubusercontent.com/87625548/130324309-add82306-10b7-48d1-bfbb-6f9e0ce2778d.png)
+![그림8](https://user-images.githubusercontent.com/87625548/130324309-add82306-10b7-48d1-bfbb-6f9e0ce2778d.png)  
+
+***
+
+참고사이트:https://www.middlewareinventory.com/blog/docker-reverse-proxy-example/
