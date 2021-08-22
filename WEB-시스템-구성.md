@@ -5,7 +5,7 @@ VMs 위치
 >  C:\APIServer\
 
 서버 엔진
-> Apache Tomcat 8.x(미정)  
+> Apache Tomcat 8.4
 
 포트 번호 
 > 80
