@@ -1,8 +1,13 @@
 ## VMs NIC 설정
 
 vEthernet(WSL) TCP/IPv4 
-> IP : 10.0.0.254  
-> 서브넷 마스크 : 255.255.255.0  
+ 
+
+> Subnet : 172.17.xxx.xx/23 
+> Address : 172.17.xxx.xxx(CIDR 범위 내 하나 지정)
+> Gateway : 172.17.xxx.xxx(WSL IP)
+> Name servers : 172.17.112.1
+
 
 Wi-Fi 공유 속성  
 > 홈 네트워킹 연결 : vEthernet(WSL) 
@@ -14,8 +19,6 @@ ubuntu20.04 설정
 ## ubuntu20.04 NIC 설정
 
 IPv4 Method  
-> Subnet : 10.0.0.0/24  
-> Address : 10.0.0.16  
-> Gateway : 10.0.0.254  
-> Name servers : 168.126.63.1,168.126.63.2
+IP : 172.17.XXX.XXX
+서브넷 마스크 : 255.255.254.0
 
