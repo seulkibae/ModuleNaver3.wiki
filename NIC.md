@@ -1,6 +1,6 @@
 ## VMs NIC 설정
 
-vEthernet(WSL) TCP/IPv4 
+VM TCP/IPv4 
  
 
 > Subnet : 172.17.xxx.xx/23   
